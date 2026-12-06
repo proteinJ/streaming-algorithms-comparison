@@ -17,6 +17,7 @@ h2 { font-size: 14pt; border-bottom: 1px solid #999; padding-bottom: 3px; margin
 h3 { font-size: 11.5pt; margin-top: 16px; }
 h4 { font-size: 10.5pt; margin: 14px 0 4px; }
 h2, h3, h4 { break-after: avoid; page-break-after: avoid; }
+p:has(+ table) { break-after: avoid; page-break-after: avoid; }
 table { border-collapse: collapse; font-size: 8.5pt; margin: 8px 0; page-break-inside: avoid; }
 th, td { border: 1px solid #aaa; padding: 3px 6px; }
 th { background: #eee; }
