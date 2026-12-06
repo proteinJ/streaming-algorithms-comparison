@@ -12,7 +12,7 @@ mkdir -p data && curl -L -o data/ml-1m.zip https://files.grouplens.org/datasets/
 unzip -q data/ml-1m.zip -d data        # data/ml-1m/ratings.dat (약 25MB)
 .venv/bin/python sketches.py           # 알고리즘 자체 검증만 (수 초)
 .venv/bin/python main.py               # 전체 실험 → results/*.csv, figures/*.png (약 5분)
-.venv/bin/python build_report.py 과제4_2243083_박재현.pdf   # report.md → PDF (Chrome 필요)
+.venv/bin/python build_report.py 보고서_2243083_박재현.pdf   # report.md → PDF (Chrome 필요)
 ```
 
 해시와 난수 시드를 고정했으므로 정확도·메모리 수치는 다시 실행해도 같다. 처리 시간은 실행할 때마다 조금씩 달라진다.
