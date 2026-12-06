@@ -1,7 +1,8 @@
-"""Ground Truth 를 만들고 기본 실험을 실행한다: python main.py  (결과는 results/)"""
+"""전체 실험을 순서대로 실행한다: python main.py  (약 5분, 결과는 results/)"""
 from pathlib import Path
 
 import experiments
+import sweeps
 from dataset import RATINGS_FILE, GroundTruth
 from sketches import self_test
 
@@ -15,6 +16,7 @@ def main():
     truth = GroundTruth()
     experiments.log(f"Ground Truth 완료: 레코드 {truth.n:,}개")
     experiments.basic_experiment(truth)
+    sweeps.parameter_experiments(truth)
 
 
 if __name__ == "__main__":
