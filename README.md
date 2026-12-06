@@ -28,8 +28,8 @@ unzip -q data/ml-1m.zip -d data        # data/ml-1m/ratings.dat (약 25MB)
 | `sweeps.py` | 파라미터 비교 실험 |
 | `plots.py` | `results/*.csv` 로 그림 6장 그리기 (`python plots.py` 로 그림만 다시 그릴 수 있음) |
 | `main.py` | 위 단계를 순서대로 실행 |
-| `build_report.py` | 보고서 변환. `report.md` 의 `{{table:…}}`, `{{val:…}}` 자리에 `results/*.csv` 값을 넣는다 |
-| `report.md` | 보고서 원본 |
+| `build_report.py` | `report.md` 를 HTML 로 바꾸고 Chrome 으로 PDF 를 만든다 |
+| `report.md` | 보고서 원본. 표와 수치는 `results/*.csv` 의 값을 옮겨 적은 것이다 |
 | `results/` | 실험 결과 CSV |
 | `figures/` | 그림 6장 |
 
