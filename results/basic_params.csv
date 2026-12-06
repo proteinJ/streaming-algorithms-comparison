@@ -1,0 +1,2 @@
+n_ins,n_neg,bloom_m,bloom_k,bloom_bits_per_item,bloom_fill_pct,bloom_fp,cms_w,cms_d,cms_counters,cms_bound,cms_max_err,cms_exact_pct,cms_top20_match,cms_us_per_query,hll_b,hll_m,res_k,hll_seeds,res_seeds,res_mean,gt_sample_ms,stream_top10_match
+500104,500105,4793527,7,9.585060307456049,51.836215796844364,5023,2719,5,13595,999.9448140350104,770,78.03561791689152,20,0.7847072304057081,14,16384,10000,30,50,3.5764,2.4622086639283225,10
